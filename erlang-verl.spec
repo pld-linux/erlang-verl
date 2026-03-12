@@ -6,7 +6,7 @@ License:	Apache v2
 Group:		Development/Languages
 Source0:	https://repo.hex.pm/tarballs/verl-%{version}.tar
 # Source0-md5:	da68cacec8c9c105a4a3e1be0b0a88eb
-# Local patch: disable dev-only project plugins (docs/lint/format/test helpers)
+# disable dev-only project plugins (docs/lint/format/test helpers)
 # so the package builds offline/reproducibly without changing runtime behavior.
 Patch0:		disable-project-plugins.patch
 URL:		https://hex.pm/packages/verl
