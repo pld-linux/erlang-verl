@@ -1,0 +1,5 @@
+--- a/rebar.config
++++ b/rebar.config
+@@ -7,1 +7,1 @@
+-{project_plugins, [erlfmt, rebar3_proper, rebar3_hex, covertool, rebar3_lint, rebar3_hank]}.
++{project_plugins, []}.
